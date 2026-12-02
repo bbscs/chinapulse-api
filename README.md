@@ -1,5 +1,7 @@
 # ChinaPulse API & MCP Server
 
+[![mcptry](https://mcptry.com/badge/cn.cnpulse.pulse/chinapulse)](https://mcptry.com/servers/cn.cnpulse.pulse/chinapulse)
+
 Clean, deduplicated, **English-translated Chinese Tech, Finance, Open-Source & Trending Intelligence API** with **AI Sentiment Scoring (`bullish` / `neutral` / `bearish`, `-1.0` to `+1.0`)** and native **Model Context Protocol (MCP)** support.
 
 Built for AI Agents (**Cursor, Claude, Windsurf, Dify, n8n**) and global developers who need reliable, low-token Chinese public market & tech intelligence.

@@ -1,6 +1,6 @@
 # ChinaPulse API & MCP Server
 
-[![mcptry](https://mcptry.com/badge/cn.cnpulse.pulse/chinapulse)](https://mcptry.com/servers/cn.cnpulse.pulse/chinapulse)
+[![mcptry](https://mcptry.com/badge/cn.cnpulse.pulse/chinapulse)](https://mcptry.com/servers/cn.cnpulse.pulse/chinapulse) [![Run in Postman](https://run.pstmn.io/button.svg)](https://www.postman.com/xiaoliyang74-9050642/cnpulse-china-a-share-filings-supply-chain-real-time-news-apis/overview)
 
 Clean, deduplicated, **English-translated Chinese Tech, Finance, Open-Source & Trending Intelligence API** with **AI Sentiment Scoring (`bullish` / `neutral` / `bearish`, `-1.0` to `+1.0`)** and native **Model Context Protocol (MCP)** support.
 
@@ -9,6 +9,7 @@ Built for AI Agents (**Cursor, Claude, Windsurf, Dify, n8n**) and global develop
 - **Live Demo & Console**: https://pulse.cnpulse.cn
 - **RapidAPI Marketplace**: https://rapidapi.com/liyangxiao/api/chinapulse-bilingual-china-tech-finance-sentiment-api
 - **Interactive OpenAPI Docs**: https://pulse.cnpulse.cn/docs
+- **Postman Public Workspace**: [Try live in Postman](https://www.postman.com/xiaoliyang74-9050642/cnpulse-china-a-share-filings-supply-chain-real-time-news-apis/overview) | [Direct Collection JSON](https://pulse.cnpulse.cn/postman_collection.json)
 
 ## Key Features
 
